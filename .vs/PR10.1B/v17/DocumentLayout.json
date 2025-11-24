@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\imyku\\Desktop\\Student\\PR10.1B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0267AAF-D37E-482D-84BB-0639BD42618B}|PR10.1B\\PR10.1B.vcxproj|C:\\Users\\imyku\\Desktop\\Student\\PR10.1B\\PR10.1B\\PR10.1B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F0267AAF-D37E-482D-84BB-0639BD42618B}|PR10.1B\\PR10.1B.vcxproj|solutionrelative:PR10.1B\\PR10.1B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0267AAF-D37E-482D-84BB-0639BD42618B}|PR10.1B\\PR10.1B.vcxproj|C:\\Users\\imyku\\Desktop\\Student\\PR10.1B\\PR10.1B\\StudentLabUnion.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F0267AAF-D37E-482D-84BB-0639BD42618B}|PR10.1B\\PR10.1B.vcxproj|solutionrelative:PR10.1B\\StudentLabUnion.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0267AAF-D37E-482D-84BB-0639BD42618B}|PR10.1B\\PR10.1B.vcxproj|C:\\Users\\imyku\\Desktop\\Student\\PR10.1B\\PR10.1B\\StudentLabUnion.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F0267AAF-D37E-482D-84BB-0639BD42618B}|PR10.1B\\PR10.1B.vcxproj|solutionrelative:PR10.1B\\StudentLabUnion.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Users\\imyku\\Desktop\\Student\\PR10.1B\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\imyku\\Desktop\\Student\\PR10.1B\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\imyku\\Desktop\\Student\\PR10.1B\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T17:36:57.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PR10.1B.cpp",
+              "DocumentMoniker": "C:\\Users\\imyku\\Desktop\\Student\\PR10.1B\\PR10.1B\\PR10.1B.cpp",
+              "RelativeDocumentMoniker": "PR10.1B\\PR10.1B.cpp",
+              "ToolTip": "C:\\Users\\imyku\\Desktop\\Student\\PR10.1B\\PR10.1B\\PR10.1B.cpp",
+              "RelativeToolTip": "PR10.1B\\PR10.1B.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T15:57:18.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentLabUnion.cpp",
+              "DocumentMoniker": "C:\\Users\\imyku\\Desktop\\Student\\PR10.1B\\PR10.1B\\StudentLabUnion.cpp",
+              "RelativeDocumentMoniker": "PR10.1B\\StudentLabUnion.cpp",
+              "ToolTip": "C:\\Users\\imyku\\Desktop\\Student\\PR10.1B\\PR10.1B\\StudentLabUnion.cpp",
+              "RelativeToolTip": "PR10.1B\\StudentLabUnion.cpp",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAAAGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T15:58:29.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentLabUnion.h",
+              "DocumentMoniker": "C:\\Users\\imyku\\Desktop\\Student\\PR10.1B\\PR10.1B\\StudentLabUnion.h",
+              "RelativeDocumentMoniker": "PR10.1B\\StudentLabUnion.h",
+              "ToolTip": "C:\\Users\\imyku\\Desktop\\Student\\PR10.1B\\PR10.1B\\StudentLabUnion.h",
+              "RelativeToolTip": "PR10.1B\\StudentLabUnion.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-24T15:57:53.104Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
